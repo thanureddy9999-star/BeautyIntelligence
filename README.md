@@ -2,6 +2,12 @@
 
 ### Decoding the skincare consumer.
 
+### Live Interactive Dashboard
+
+[Explore BeautyIntelligence →](https://beautyintelligence.streamlit.app/)
+
+Explore Singapore skincare search trends, competitive positioning, consumer sentiment and data-driven marketing opportunities through an interactive analytics platform.
+
 An independent consumer and market intelligence project exploring Singapore's skincare landscape through search behaviour, competitive positioning, retail intelligence and natural language processing.
 
 ## Business Objective
