@@ -1,0 +1,41 @@
+brand,aspect,Positive,Negative,Neutral,Mixed,reviews_mentioning_aspect,positive_pct,negative_pct,neutral_pct,mixed_pct,brand_total_reviews,mention_rate_pct,low_sample_flag
+Bioderma,Effectiveness,17,4,3,1,25,68.0,16.0,12.0,4.0,151,16.56,False
+Bioderma,Fragrance,7,1,0,1,9,77.78,11.11,0.0,11.11,151,5.96,True
+Bioderma,Ingredients,0,2,2,0,4,0.0,50.0,50.0,0.0,151,2.65,True
+Bioderma,Loyalty,3,0,0,0,3,100.0,0.0,0.0,0.0,151,1.99,True
+Bioderma,Packaging,7,8,10,0,25,28.0,32.0,40.0,0.0,151,16.56,False
+Bioderma,Pricing,15,1,2,2,20,75.0,5.0,10.0,10.0,151,13.25,False
+Bioderma,Skin compatibility,24,20,7,6,57,42.11,35.09,12.28,10.53,151,37.75,False
+Bioderma,Texture,15,3,10,0,28,53.57,10.71,35.71,0.0,151,18.54,False
+CeraVe,Effectiveness,136,15,28,14,193,70.47,7.77,14.51,7.25,493,39.15,False
+CeraVe,Fragrance,36,24,19,4,83,43.37,28.92,22.89,4.82,493,16.84,False
+CeraVe,Ingredients,24,12,16,1,53,45.28,22.64,30.19,1.89,493,10.75,False
+CeraVe,Loyalty,7,5,2,0,14,50.0,35.71,14.29,0.0,493,2.84,True
+CeraVe,Packaging,20,5,19,0,44,45.45,11.36,43.18,0.0,493,8.92,False
+CeraVe,Pricing,35,16,6,1,58,60.34,27.59,10.34,1.72,493,11.76,False
+CeraVe,Skin compatibility,40,51,23,16,130,30.77,39.23,17.69,12.31,493,26.37,False
+CeraVe,Texture,76,29,32,5,142,53.52,20.42,22.54,3.52,493,28.8,False
+Cetaphil,Effectiveness,31,2,4,1,38,81.58,5.26,10.53,2.63,105,36.19,False
+Cetaphil,Fragrance,12,8,5,2,27,44.44,29.63,18.52,7.41,105,25.71,False
+Cetaphil,Ingredients,1,5,5,2,13,7.69,38.46,38.46,15.38,105,12.38,True
+Cetaphil,Loyalty,1,1,0,0,2,50.0,50.0,0.0,0.0,105,1.9,True
+Cetaphil,Packaging,3,6,3,0,12,25.0,50.0,25.0,0.0,105,11.43,True
+Cetaphil,Pricing,15,0,3,0,18,83.33,0.0,16.67,0.0,105,17.14,True
+Cetaphil,Skin compatibility,13,13,6,1,33,39.39,39.39,18.18,3.03,105,31.43,False
+Cetaphil,Texture,21,7,12,5,45,46.67,15.56,26.67,11.11,105,42.86,False
+Eucerin,Effectiveness,62,4,8,2,76,81.58,5.26,10.53,2.63,205,37.07,False
+Eucerin,Fragrance,19,6,9,1,35,54.29,17.14,25.71,2.86,205,17.07,False
+Eucerin,Ingredients,2,2,5,0,9,22.22,22.22,55.56,0.0,205,4.39,True
+Eucerin,Loyalty,3,1,1,0,5,60.0,20.0,20.0,0.0,205,2.44,True
+Eucerin,Packaging,7,2,5,1,15,46.67,13.33,33.33,6.67,205,7.32,True
+Eucerin,Pricing,14,10,2,0,26,53.85,38.46,7.69,0.0,205,12.68,False
+Eucerin,Skin compatibility,17,10,6,3,36,47.22,27.78,16.67,8.33,205,17.56,False
+Eucerin,Texture,37,31,17,4,89,41.57,34.83,19.1,4.49,205,43.41,False
+La Roche-Posay,Effectiveness,56,10,7,10,83,67.47,12.05,8.43,12.05,180,46.11,False
+La Roche-Posay,Fragrance,15,14,8,2,39,38.46,35.9,20.51,5.13,180,21.67,False
+La Roche-Posay,Ingredients,11,5,10,1,27,40.74,18.52,37.04,3.7,180,15.0,False
+La Roche-Posay,Loyalty,2,2,2,0,6,33.33,33.33,33.33,0.0,180,3.33,True
+La Roche-Posay,Packaging,6,10,10,0,26,23.08,38.46,38.46,0.0,180,14.44,False
+La Roche-Posay,Pricing,11,3,7,0,21,52.38,14.29,33.33,0.0,180,11.67,False
+La Roche-Posay,Skin compatibility,27,20,10,8,65,41.54,30.77,15.38,12.31,180,36.11,False
+La Roche-Posay,Texture,30,18,14,7,69,43.48,26.09,20.29,10.14,180,38.33,False

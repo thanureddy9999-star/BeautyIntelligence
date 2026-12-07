@@ -1,0 +1,16 @@
+brand,model_sentiment,count
+Bioderma,Negative,22
+Bioderma,Neutral,9
+Bioderma,Positive,120
+CeraVe,Negative,82
+CeraVe,Neutral,46
+CeraVe,Positive,365
+Cetaphil,Negative,24
+Cetaphil,Neutral,11
+Cetaphil,Positive,70
+Eucerin,Negative,36
+Eucerin,Neutral,14
+Eucerin,Positive,155
+La Roche-Posay,Negative,46
+La Roche-Posay,Neutral,14
+La Roche-Posay,Positive,120
